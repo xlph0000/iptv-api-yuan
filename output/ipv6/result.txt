@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-15 23:59:18,http://cdn5.163189.xyz/163189/rthk33$订阅源
+2026-12-16 17:46:13,http://cdn5.163189.xyz/163189/rthk33$订阅源
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33$订阅源
@@ -13,6 +13,7 @@ CCTV-4,http://go.kdsvip.top/ysp/cctv4$订阅源
 CCTV-5+,http://go.kdsvip.top/ysp/cctv5p$订阅源
 CCTV-6,http://go.kdsvip.top/ysp/cctv6$订阅源
 CCTV-7,http://go.kdsvip.top/ysp/cctv7$订阅源
+CCTV-8,http://go.kdsvip.top/ysp/cctv8$订阅源
 CCTV-9,http://cdn5.163189.xyz/163189/cctv9$订阅源
 CCTV-12,http://cdn5.163189.xyz/163189/cctv12$订阅源
 CCTV-12,http://go.kdsvip.top/ysp/cctv12$订阅源
@@ -22,22 +23,24 @@ CCTV-15,http://go.kdsvip.top/ysp/cctv15$订阅源
 CCTV-16,http://cdn5.163189.xyz/163189/cctv16$订阅源
 CCTV-16,http://go.kdsvip.top/ysp/cctv16$订阅源
 CCTV-17,http://cdn5.163189.xyz/163189/cctv17$订阅源
+CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 
 📡卫视频道,#genre#
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8$订阅源
+湖北卫视,http://go.kdsvip.top/ysp/hubws$订阅源
 黑龙江卫视,http://go.kdsvip.top/ysp/hljws$订阅源
 安徽卫视,http://go.kdsvip.top/ysp/ahws$订阅源
 重庆卫视,http://go.kdsvip.top/ysp/cqws$订阅源
-东南卫视,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8$订阅源
 东南卫视,http://go.kdsvip.top/ysp/dnws$订阅源
-甘肃卫视,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8$订阅源
+东南卫视,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8$订阅源
 甘肃卫视,http://go.kdsvip.top/ysp/gsws$订阅源
+甘肃卫视,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8$订阅源
 甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8$订阅源
 广西卫视,http://go.kdsvip.top/ysp/gxws$订阅源
 贵州卫视,http://go.kdsvip.top/ysp/gzws$订阅源
 海南卫视,http://go.kdsvip.top/ysp/hainws$订阅源
-河北卫视,https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1854721069&k=ca557faf4d869ca5959ee951a3da2817$订阅源
 河北卫视,http://go.kdsvip.top/ysp/hbws$订阅源
+河北卫视,https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1854721069&k=ca557faf4d869ca5959ee951a3da2817$订阅源
 吉林卫视,http://go.kdsvip.top/ysp/jlws$订阅源
 江西卫视,http://go.kdsvip.top/ysp/jxws$订阅源
 辽宁卫视,http://go.kdsvip.top/ysp/lnws$订阅源
